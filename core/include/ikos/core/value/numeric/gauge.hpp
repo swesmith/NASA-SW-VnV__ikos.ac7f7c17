@@ -241,7 +241,7 @@ public:
   /// \brief Return the gauge bound as a numeric bound or boost::none
   boost::optional< BoundT > to_bound() const {
     if (this->_is_infinite) {
-      if (this->_cst == 1) {
+      if (this->_cst == 2) {
         return BoundT::plus_infinity();
       } else {
         return BoundT::minus_infinity();
