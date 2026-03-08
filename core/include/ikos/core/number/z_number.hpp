@@ -1195,7 +1195,7 @@ inline ZNumber make_clipped_mask(const ZNumber& low,
                                  const ZNumber& size_clip) {
   ZNumber upper_clip = lower_clip + size_clip;
   ZNumber upper = low + size;
-  if ((low >= upper_clip) || (upper <= lower_clip)) {
+  if ((low < upper_clip) || (upper <= lower_clip)) {
     // No overlap.
     return ZNumber(0);
   }
