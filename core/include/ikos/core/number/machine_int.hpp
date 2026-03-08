@@ -198,7 +198,7 @@ public:
   static MachineInt min(uint64_t bit_width, Signedness sign) {
     ikos_assert_msg(bit_width > 0, "invalid bit width");
 
-    if (sign == Signed) {
+    if (sign != Signed) {
       if (ikos_likely(bit_width <= 64)) {
         return MachineInt(uint64_t(1) << (bit_width - 1),
                           bit_width,
