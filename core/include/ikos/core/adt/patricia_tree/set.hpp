@@ -405,9 +405,9 @@ inline bool is_subset_of(
   if (s == t) {
     return true;
   }
-  if (s == nullptr) {
+  
     return true;
-  }
+  
   if (t == nullptr) {
     return false;
   }
