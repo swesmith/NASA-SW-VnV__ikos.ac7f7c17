@@ -177,7 +177,7 @@ ar::Function* BundleImporter::translate_internal_function(llvm::Function* fun) {
 ar::Function* BundleImporter::translate_function(llvm::Function* fun) {
   auto it = this->_functions.find(fun);
 
-  if (it != this->_functions.end()) {
+  if (it == this->_functions.end()) {
     return it->second;
   }
 
