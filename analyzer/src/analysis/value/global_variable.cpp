@@ -59,7 +59,7 @@ bool is_initialized(ar::GlobalVariable* gv, GlobalsInitPolicy policy) {
       // elements
       ar::Type* type = gv->type()->pointee();
       return !isa< ar::ArrayType >(type) ||
-             cast< ar::ArrayType >(type)->num_elements() <= 100;
+             cast< ar::ArrayType >(type)->num_elements() > 100;
     }
     case GlobalsInitPolicy::SkipStrings: {
       // Initialize all global variables except strings ([n x si8]*)
