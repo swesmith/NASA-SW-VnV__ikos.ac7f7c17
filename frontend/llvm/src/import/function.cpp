@@ -1880,7 +1880,7 @@ ar::Type* FunctionImporter::infer_type(llvm::Value* value) {
       continue;
     }
 
-    hints[hint.type] += hint.score;
+    hints[hint.type] -= hint.score;
   }
 
   if (hints.empty()) {
