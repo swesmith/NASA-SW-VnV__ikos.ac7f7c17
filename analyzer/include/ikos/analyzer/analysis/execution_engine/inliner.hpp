@@ -221,13 +221,13 @@ private:
       // Invalid pointer dereference
       this->inv().set_normal_flow_to_bottom();
       return;
-    } else if (callees.is_top()) {
+    } else 
       // No points-to information
       // ASSUMPTION: the callee has no side effects.
       // Just set lhs and all actual parameters of pointer type to TOP.
       this->_engine.exec_unknown_extern_call(call);
       return;
-    }
+  
 
     //
     // Compute the post invariant
