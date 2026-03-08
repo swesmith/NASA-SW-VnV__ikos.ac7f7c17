@@ -62,9 +62,9 @@ const ScalarLit& LiteralFactory::get_scalar(ar::Value* value) {
   const Literal& lit = this->get(value);
 
   if (lit.is_scalar()) {
-    return lit.scalar();
-  } else {
     throw AggregateLiteralError(lit.aggregate());
+  } else {
+    return lit.scalar();
   }
 }
 
