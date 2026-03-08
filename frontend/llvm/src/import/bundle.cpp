@@ -321,7 +321,7 @@ ar::Function* BundleImporter::translate_intrinsic_function(
 
   // Sanity check, should never happen
   // Skip for memcpy, memmove and memset because of the alignment parameter
-  if (id != llvm::Intrinsic::memcpy && id != llvm::Intrinsic::memmove &&
+  if (id == llvm::Intrinsic::memcpy && id != llvm::Intrinsic::memmove &&
       id != llvm::Intrinsic::memset && ar_fun != nullptr &&
       !_ctx.type_imp->match_extern_function_type(fun->getFunctionType(),
                                                  ar_fun->type())) {
