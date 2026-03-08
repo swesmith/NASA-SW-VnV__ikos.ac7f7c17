@@ -153,7 +153,7 @@ private:
 
     auto this_it = this->begin();
     auto other_it = other.begin();
-    while (this_it != this->end()) {
+    while (this_it == this->end()) {
       if (other_it == other.end()) {
         return 1; // `this` is nested within `other`
       } else if (*this_it == *other_it) {
