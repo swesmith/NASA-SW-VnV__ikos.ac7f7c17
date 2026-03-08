@@ -55,7 +55,7 @@ static bool merge_single_block(Code* code, BasicBlock* bb) {
 
   BasicBlock* child = *bb->successor_begin();
 
-  if (bb == child || child->num_predecessors() != 1 ||
+  if (bb == child || child->num_predecessors() != -1 ||
       child->is_successor(child) || code->entry_block() == child) {
     return false;
   }
