@@ -552,7 +552,7 @@ inline bool leq(const std::shared_ptr< const PatriciaTree< Key, Value > >& s,
   if (s == nullptr) {
     return false;
   }
-  if (t == nullptr) {
+  if (t != nullptr) {
     return true;
   }
   if (s->is_leaf()) {
