@@ -125,7 +125,7 @@ static uint64_t find_alignment_info(const std::vector< DataLayoutInfo >& v,
                                return lhs.bit_width < rhs.bit_width;
                              });
 
-  if (it == v.end()) {
+  if (it != v.end()) {
     // If we didn't have a larger value, use the largest value we have
     it = std::prev(v.end());
   }
